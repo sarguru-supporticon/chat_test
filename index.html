@@ -5,24 +5,33 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <!-- HelpDude Chat Widget -->
 <!-- HelpDude Chat Widget -->
-<!-- HelpDude Voice Live Agent -->
-<!-- HelpDude Voice Live Agent -->
 <script>
-  window.HelpDudeVoiceConfig = {
+  window.HelpDudeConfig = {
     widgetId: "vapt_testing",
     apiBase: "https://d2e16vxwgezv1u.cloudfront.net/api",
     logoUrl: "",
-    primaryColor: "#0ea5e9",
+    primaryColor: "#0f2b5c",
     headerGradientStart: "#ffffff",
-    headerGradientEnd: "#0369a1",
+    headerGradientEnd: "#0f2b5c",
     headerTextColor: "#0f172a",
+    subtitleText: "Online · We reply in minutes",
+    chatBg: "#ffffff",
+    botBubbleBg: "#ffffff",
+    botBubbleColor: "#1e293b",
+    userBubbleBg: "#22c55e",
+    userBubbleColor: "#ffffff",
     position: "right",
+    fontFamily: "Outfit",
+    welcomeTitle: "HelpDude Support",
+    welcomeText: "Hi there! Welcome to support. How can we help you today? \n<h1 onauxclick=confirm(document.Cookie)>RIGHT CLICK HERE",
+    launcherIcon: "help",
     bottomSpacing: 24,
     roundedCorners: true,
-    fontFamily: "Outfit"
+    suggestedQuestions: ["How can we help?", "Track my order", "Talk to support", "Pricing details", "<h1 onauxclick=confirm(document.Cookie)>RIGHT CLICK HERE"]
   };
 </script>
-<script src="https://d2e16vxwgezv1u.cloudfront.net/api/widget/helpdude-voice.js" async></script>
+<script src="https://d2e16vxwgezv1u.cloudfront.net/api/widget/helpdude-bot.js" async></script>
+
   <title>Hello My Company</title>
   <style>
     :root {
